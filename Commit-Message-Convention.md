@@ -2,11 +2,12 @@
 
 Any line of the commit message cannot be longer than 100 characters! This allows the message to be easier to read on github as well as in various git tools.
 
-`<type>(<scope>): <subject>`
-`<BLANK LINE>`
-`<body>`
-`<BLANK LINE>`
-`<footer>`
+`<type>(<scope>): <subject>`  
+`<BLANK LINE>`  
+`<body>`   
+`<BLANK LINE>`  
+`<footer>`  
+
 ### Message Header
 
 ### Message Header
